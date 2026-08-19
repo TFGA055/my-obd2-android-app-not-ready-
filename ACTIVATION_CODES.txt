@@ -1,0 +1,13 @@
+## Админы (полный доступ + исходный код в меню)
+ADMIN-PULSE-9K2M-7X4Q
+ADMIN-NEXUS-4H8W-1R6T
+ADMIN-SOURCE-8D3V-2L9C
+
+## Пользователи (все функции кроме исходников)
+USER-DRIVE-3L9P-8C2N
+USER-SCAN-7M4K-5B1V
+USER-AUTO-2Q8D-6F3H
+USER-OBD2-1W5Y-9J7Z
+USER-PULSE-6T4R-0K8M
+
+Гость — без кода: чтение базовых датчиков и ошибок, без стирания и тестов.
