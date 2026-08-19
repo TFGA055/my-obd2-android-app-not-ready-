@@ -1,0 +1,11 @@
+{
+  "name": "OBD Pulse",
+  "description": "Профессиональный диагностический сканер ELM327 / OBD2 (SAE J1979): опрос 30+ живых PID датчиков, осциллограф, чтение и расшифровка кодов неисправностей DTC (Mode 03/07/0A), сброс Check Engine (Mode 04), тесты готовности I/M и ИИ-автопомощник.",
+  "requestFramePermissions": [
+    "bluetooth",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

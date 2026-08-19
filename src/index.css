@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@layer base {
+  :root,
+  :root[data-theme="dark"],
+  [data-theme="dark"] {
+    --app-bg: #0B1220;
+    --app-card: #0E1626;
+    --app-card-sub: #111C33;
+    --app-border: #1E293B;
+    --app-text: #F1F5F9;
+    --app-muted: #94A3B8;
+    color-scheme: dark;
+  }
+
+  :root[data-theme="light"],
+  [data-theme="light"],
+  .theme-light {
+    --app-bg: #F1F5F9;
+    --app-card: #FFFFFF;
+    --app-card-sub: #F8FAFC;
+    --app-border: #CBD5E1;
+    --app-text: #0F172A;
+    --app-muted: #64748B;
+    color-scheme: light;
+  }
+
+  :root[data-theme="cyber"],
+  [data-theme="cyber"],
+  .theme-cyber {
+    --app-bg: #050814;
+    --app-card: #0A1026;
+    --app-card-sub: #0E1838;
+    --app-border: #3B2384;
+    --app-text: #E0F2FE;
+    --app-muted: #7DD3FC;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--app-bg);
+    color: var(--app-text);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  code, kbd, samp, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Font classes */
+.font-plus-jakarta {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
+}
+
+.font-inter {
+  font-family: 'Inter', system-ui, sans-serif !important;
+}
+
+.font-roboto {
+  font-family: 'Roboto', system-ui, sans-serif !important;
+}
+
+.font-montserrat {
+  font-family: 'Montserrat', system-ui, sans-serif !important;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', Georgia, serif !important;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+/* Theme Adaptive Utility Classes */
+.app-bg {
+  background-color: var(--app-bg) !important;
+}
+
+.app-card-bg {
+  background-color: var(--app-card) !important;
+  border-color: var(--app-border) !important;
+}
+
+.app-card-sub-bg {
+  background-color: var(--app-card-sub) !important;
+  border-color: var(--app-border) !important;
+}
+
+.app-text-main {
+  color: var(--app-text) !important;
+}
+
+.app-text-muted {
+  color: var(--app-muted) !important;
+}
+
+.app-border-main {
+  border-color: var(--app-border) !important;
+}
+
+/* Custom modern scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--app-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--app-border);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0284C7;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2.5s infinite ease-in-out;
+}
